@@ -1,0 +1,1 @@
+Model: TZT TJA1050 CAN BUS Interface

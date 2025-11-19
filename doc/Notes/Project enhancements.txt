@@ -1,0 +1,36 @@
+CANBUS_Reader/Sender Project Notes: 
+
+- Be able to turn on and off without pressing a button.
+
+- Be able to read Speed and RPMs using data from CanBus not the OBDII protocol.
+
+- Enhance MPG by limiting it to 50mpg and reading one additional value, Air/Fuel Ratio. OPTIONAL: If speed below 5mph don't calculate Avg. MPG and/or Insta. MPG.
+
+- Lower display brightness according to whether or not car’s lights are on.
+
+- Change between WHITE (mpg>=30), YELLOW (21>=mpg<=29), and RED (mpg<=20) depending on MPG.
+
+- Change between WHITE (rpm<=2000), YELLOW (2001>=rpm<=2500), and RED (rpm>=2501) depending on RPM. EXPECTION: If speed above 60mph, it'll shift to WHITE (rpm<=2400), YELLOW (2401>=rpm<=2700), and RED (rpm>=2701).
+
+- Change between WHITE (mph<=70), YELLOW (71>=mph<=75), and RED (mph>=76) depending on Speed.
+
+- Change display background color to either RED or YELLOW when Gas Level is below 30.
+
+- Display Modes:
+	- 1st Mode:
+		- Drive time
+		- Speed (Max. Avg. included)
+		- RPM (Max. Avg. included)
+		- Insta. MPG (Avg. included)
+		- Gas level
+	- 2nd Mode:
+		- Drive time
+		- Speed (Max. Avg. included)
+		- Insta. MPG (Avg. included)
+		- Miles Traveled
+		- Gas level
+	- 3rd Mode:
+		- Drive Time
+		- Insta. MPG (Avg. included)
+		- Miles Traveled
+		- Gas level
